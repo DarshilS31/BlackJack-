@@ -1,0 +1,16 @@
+# Python cache files (Junk created when you run code)
+__pycache__/
+*.pyc
+
+# Virtual Environments (If you use them later)
+env/
+venv/
+.env
+
+# IDE settings (Visual Studio Code, Pycharm, etc.)
+.vscode/
+.idea/
+
+# Operating System junk
+.DS_Store
+Thumbs.db
